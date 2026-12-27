@@ -20,9 +20,11 @@ Double click on the desired file agreeing to everything.<br>
 
 
 <table>
-    <tr>
-        <td colspan="3" align="center">:us: ENGLISH</td>
-    </tr>
+<tr>
+    <td colspan="3" align="center">
+        <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="20"> ENGLISH
+    </td>
+</tr>
     <tr>
         <td>:floppy_disk:</td>
         <td>Context Menu Editor</td>
@@ -38,9 +40,11 @@ Double click on the desired file agreeing to everything.<br>
         <td>Open_CMD</td>
         <td>This will add an icon (CMD) to the explorer context menu. Runs CMD with administrator rights! Right-click anywhere free space in the folder.</td>
     </tr>
-    <tr>
-        <td colspan="3" align="center">:ru: RUSSIAN</td>
-    </tr>
+<tr>
+    <td colspan="3" align="center">
+        <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="20"> RUSSIAN
+    </td>
+</tr>
     <tr>
         <td>:floppy_disk:</td>
         <td>Context Menu Editor</td>
